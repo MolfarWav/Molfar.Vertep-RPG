@@ -1,12 +1,12 @@
 # Molfar Vertep: RPG
 
 An optional app for [Molfar Vertep](https://github.com/MolfarWav/Molfar.Vertep), a companion to Roleplay: character sheets with
-levels, and (later) turn-based combat, muster (backpack and belt) and a handoff to and from a Roleplay chat. Roleplay
+levels, turn-based combat, a muster (backpack and belt) and a hand-over to and from a Roleplay chat. Roleplay
 works fully without it.
 
 Hand-over with Roleplay: `docs/contract/README.md`.
 
-Status: the rules library (`src/rules/`) and the first screens (Party with the sheet, Battle on an example encounter) are built and tested. Sheets from Roleplay cards, the handoff to and from a chat and the muster screen are not built yet. Plan of the screens: `docs/UI-P3.md`.
+Status: a test version. Built and tested: the rules library (`src/rules/`), the Party, Muster and Battle screens, and the hand-over with Roleplay (a fight from a chat, played here, its result back in the chat; contract 0.1). Not built yet: loot into the backpack, XP for a fight, injuries into Roleplay's Dashboard, sheets made from a card by a model, undoing a result when its message is swiped or deleted. Needs Roleplay with the Fight button and an engine whose `openApp` carries a view name (1.21.1 or newer); both apps must be installed from the MolfarWav repositories, and this one under the id `rpg` (the Store does that).
 
 - Run the screens: `bun run preview`, then open `http://localhost:4175/?screen=party` (a design preview on example data; add `&theme=light`, `&lang=uk`, `&skin=cyberpunk`).
 - Rules: five stats (`might`, `agility`, `endurance`, `wits`, `spirit`), levels 1 to 10 with XP and free points, HP from
